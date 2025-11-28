@@ -1,0 +1,11 @@
+.container-modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container-card-modal {
+    background-color: #20305b;
+    padding: 30px;
+}
